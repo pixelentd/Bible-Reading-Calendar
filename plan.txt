@@ -1,0 +1,367 @@
+# Daily reading plan transcribed from the wall calendar (pages 4-15 of BibleReadingPlan copy.pdf)
+# Format: MM-DD|OT;Psalm;Proverbs;NT   ("Gen 1-2" = chapters 1 through 2, "Ps 18:1-15" = verses)
+01-01|Gen 1-2;Ps 1;Prov 1;Matt 1-2
+01-02|Gen 3-4;Ps 2;Prov 2;Matt 3-4
+01-03|Gen 5-6;Ps 3;Prov 3;Matt 5
+01-04|Gen 7-8;Ps 4;Prov 4;Matt 6
+01-05|Gen 9-10;Ps 5;Prov 5;Matt 7-8
+01-06|Gen 11-12;Ps 6;Prov 6;Matt 9
+01-07|Gen 13-14;Ps 7;Prov 7;Matt 10
+01-08|Gen 15-16;Ps 8;Prov 8;Matt 11
+01-09|Gen 17-18;Ps 9;Prov 9;Matt 12
+01-10|Gen 19-20;Ps 10;Prov 10;Matt 13
+01-11|Gen 21-22;Ps 11;Prov 11;Matt 14
+01-12|Gen 23-24;Ps 12;Prov 12;Matt 15
+01-13|Gen 25-26;Ps 13;Prov 13;Matt 16-17
+01-14|Gen 27;Ps 14;Prov 14;Matt 18
+01-15|Gen 28-29;Ps 15;Prov 15;Matt 19-20
+01-16|Gen 30;Ps 16;Prov 16;Matt 21
+01-17|Gen 31;Ps 17;Prov 17;Matt 22
+01-18|Gen 32-33;Ps 18:1-15;Prov 18;Matt 23
+01-19|Gen 34-35;Ps 18:16-36;Prov 19;Matt 24
+01-20|Gen 36-37;Ps 18:37-50;Prov 20;Matt 25
+01-21|Gen 38-39;Ps 19;Prov 21;Matt 26
+01-22|Gen 40-41;Ps 20;Prov 22;Matt 27
+01-23|Gen 42;Ps 21;Prov 23;Matt 28
+01-24|Gen 43-44;Ps 22:1-21;Prov 24;Mark 1
+01-25|Gen 45-46;Ps 22:22-31;Prov 25;Mark 2
+01-26|Gen 47-48;Ps 23;Prov 26;Mark 3
+01-27|Gen 49-50;Ps 24;Prov 27;Mark 4
+01-28|Ex 1-2;Ps 25;Prov 28;Mark 5
+01-29|Ex 3-4;Ps 26;Prov 29;Mark 6
+01-30|Ex 5-6;Ps 27;Prov 30;Mark 7
+01-31|Ex 7-8;Ps 28;Prov 31;Mark 8
+02-01|Ex 9-10;Ps 29;Prov 1;Mark 9
+02-02|Ex 11-12;Ps 30;Prov 2;Mark 10
+02-03|Ex 13-14;Ps 31;Prov 3;Mark 11
+02-04|Ex 15-16;Ps 32;Prov 4;Mark 12
+02-05|Ex 17-18;Ps 33;Prov 5;Mark 13
+02-06|Ex 19-20;Ps 34;Prov 6;Mark 14
+02-07|Ex 21-22;Ps 35:1-16;Prov 7;Mark 15
+02-08|Ex 23-24;Ps 35:17-28;Prov 8;Mark 16
+02-09|Ex 25-26;Ps 36;Prov 9;Luke 1
+02-10|Ex 27-28;Ps 37:1-22;Prov 10;Luke 2
+02-11|Ex 29;Ps 37:23-40;Prov 11;Luke 3
+02-12|Ex 30-31;Ps 38;Prov 12;Luke 4
+02-13|Ex 32-33;Ps 39;Prov 13;Luke 5
+02-14|Ex 34-35;Ps 40;Prov 14;Luke 6
+02-15|Ex 36-38;Ps 41;Prov 15;Luke 7
+02-16|Ex 39-40;Ps 42;Prov 16;Luke 8
+02-17|Lev 1-3;Ps 43;Prov 17;Luke 9
+02-18|Lev 4-5;Ps 44:1-8;Prov 18;Luke 10
+02-19|Lev 6-7;Ps 44:9-26;Prov 19;Luke 11
+02-20|Lev 8-9;Ps 45;Prov 20;Luke 12
+02-21|Lev 10-11;Ps 46;Prov 21;Luke 13
+02-22|Lev 12-13;Ps 47;Prov 22;Luke 14
+02-23|Lev 14;Ps 48;Prov 23;Luke 15
+02-24|Lev 15-16;Ps 49;Prov 24;Luke 16-17
+02-25|Lev 17-18;Ps 50;Prov 25;Luke 18
+02-26|Lev 19-20;Ps 51;Prov 26-27;Luke 19
+02-27|Lev 21-22;Ps 52;Prov 28-29;Luke 20
+02-28|Lev 23-24;Ps 53;Prov 30-31;Luke 21
+03-01|Lev 25;Ps 54;Prov 1;Luke 22
+03-02|Lev 26;Ps 55;Prov 2;Luke 23
+03-03|Lev 27;Ps 56;Prov 3;Luke 24
+03-04|Num 1-2;Ps 57;Prov 4;John 1
+03-05|Num 3;Ps 58;Prov 5;John 2
+03-06|Num 4;Ps 59;Prov 6;John 3
+03-07|Num 5-6;Ps 60;Prov 7;John 4
+03-08|Num 7;Ps 61;Prov 8;John 5
+03-09|Num 8-9;Ps 62;Prov 9;John 6
+03-10|Num 10-11;Ps 63;Prov 10;John 7
+03-11|Num 12-13;Ps 64;Prov 11;John 8
+03-12|Num 14;Ps 65;Prov 12;John 9
+03-13|Num 15-16;Ps 66;Prov 13;John 10
+03-14|Num 17-18;Ps 67;Prov 14;John 11
+03-15|Num 19-20;Ps 68:1-18;Prov 15;John 12
+03-16|Num 21-22;Ps 68:19-35;Prov 16;John 13
+03-17|Num 23-24;Ps 69:1-15;Prov 17;John 14-15
+03-18|Num 25-26;Ps 69:16-36;Prov 18;John 16-17
+03-19|Num 27-28;Ps 70;Prov 19;John 18
+03-20|Num 29-30;Ps 71:1-16;Prov 20;John 19
+03-21|Num 31-32;Ps 71:17-24;Prov 21;John 20-21
+03-22|Num 33-34;Ps 72;Prov 22;Acts 1
+03-23|Num 35-36;Ps 73:1-14;Prov 23;Acts 2
+03-24|Deut 1;Ps 73:15-28;Prov 24;Acts 3
+03-25|Deut 2-3;Ps 74:1-11;Prov 25;Acts 4
+03-26|Deut 4;Ps 74:12-23;Prov 26;Acts 5
+03-27|Deut 5-6;Ps 75;Prov 27;Acts 6
+03-28|Deut 7-8;Ps 76;Prov 28;Acts 7
+03-29|Deut 9-10;Ps 77;Prov 29;Acts 8
+03-30|Deut 11-12;Ps 78:1-20;Prov 30;Acts 9
+03-31|Deut 13-14;Ps 78:21-33;Prov 31;Acts 10
+04-01|Deut 15-16;Ps 78:34-55;Prov 1;Acts 11-12
+04-02|Deut 17-19;Ps 78:56-72;Prov 2;Acts 13
+04-03|Deut 20-21;Ps 79;Prov 3;Acts 14
+04-04|Deut 22-23;Ps 80;Prov 4;James 1-2
+04-05|Deut 24-25;Ps 81;Prov 5;James 3-5
+04-06|Deut 26-27;Ps 82;Prov 6;Acts 15
+04-07|Deut 28;Ps 83;Prov 7;Gal 1-2
+04-08|Deut 29-30;Ps 84;Prov 8;Gal 3-4
+04-09|Deut 31-32;Ps 85;Prov 9;Gal 5-6
+04-10|Deut 33-34;Ps 86;Prov 10;Acts 16
+04-11|Josh 1-3;Ps 87;Prov 11;Phil 1-2
+04-12|Josh 4-5;Ps 88;Prov 12;Phil 3-4
+04-13|Josh 6-7;Ps 89:1-18;Prov 13;Acts 17
+04-14|Josh 8-9;Ps 89:19-37;Prov 14;1 Thess 1-3
+04-15|Josh 10-11;Ps 89:38-52;Prov 15;1 Thess 4-5
+04-16|Josh 12-14;Ps 90;Prov 16;2 Thess 1-3
+04-17|Josh 15-16;Ps 91;Prov 17;Acts 18
+04-18|Josh 17-18;Ps 92;Prov 18;1 Cor 1-2
+04-19|Josh 19-20;Ps 93;Prov 19;1 Cor 3-4
+04-20|Josh 21-22;Ps 94:1-11;Prov 20;1 Cor 5-6
+04-21|Josh 23-24;Ps 94:12-23;Prov 21;1 Cor 7-8
+04-22|Judg 1-2;Ps 95;Prov 22;1 Cor 9-10
+04-23|Judg 3-4;Ps 96;Prov 23;1 Cor 11-12
+04-24|Judg 5-6;Ps 97;Prov 24;1 Cor 13-14
+04-25|Judg 7-8;Ps 98;Prov 25;1 Cor 15
+04-26|Judg 9;Ps 99;Prov 26;1 Cor 16
+04-27|Judg 10-11;Ps 100;Prov 27;2 Cor 1-2
+04-28|Judg 12-14;Ps 101;Prov 28;2 Cor 3-5
+04-29|Judg 15-16;Ps 102:1-17;Prov 29;2 Cor 6-7
+04-30|Judg 17;Ps 102:18-28;Prov 30-31;2 Cor 8-9
+05-01|Judg 18-19;Ps 103;Prov 1;2 Cor 10-11
+05-02|Judg 20-21;Ps 104:1-17;Prov 2;2 Cor 12-13
+05-03|Ruth 1-2;Ps 104:18-35;Prov 3;Acts 19
+05-04|Ruth 3-4;Ps 105:1-15;Prov 4;Acts 20
+05-05|1 Sam 1-2;Ps 105:16-45;Prov 5;Eph 1-2
+05-06|1 Sam 3-5;Ps 106:1-15;Prov 6;Eph 3-4
+05-07|1 Sam 6-7;Ps 106:16-33;Prov 7;Eph 5-6
+05-08|1 Sam 8-9;Ps 106:34-48;Prov 8;Rom 1
+05-09|1 Sam 10-11;Ps 107:1-22;Prov 9;Rom 2-3
+05-10|1 Sam 12-13;Ps 107:23-43;Prov 10;Rom 4-5
+05-11|1 Sam 14;Ps 108;Prov 11;Rom 6-7
+05-12|1 Sam 15-16;Ps 109:1-13;Prov 12;Rom 8
+05-13|1 Sam 17;Ps 109:14-31;Prov 13;Rom 9-10
+05-14|1 Sam 18-19;Ps 110;Prov 14;Rom 11-12
+05-15|1 Sam 20-21;Ps 111;Prov 15;Rom 13-14
+05-16|1 Sam 22-23;Ps 112;Prov 16;Rom 15
+05-17|1 Sam 24-25;Ps 113;Prov 17;Rom 16
+05-18|1 Sam 26-27;Ps 114;Prov 18;Acts 21
+05-19|1 Sam 28-29;Ps 115;Prov 19;Acts 22
+05-20|1 Sam 30-31;Ps 116;Prov 20;Acts 23
+05-21|2 Sam 1-2;Ps 117;Prov 21;Acts 24
+05-22|2 Sam 3-4;Ps 118:1-14;Prov 22;Acts 25-26
+05-23|2 Sam 5-6;Ps 118:15-29;Prov 23;Acts 27
+05-24|2 Sam 7-9;Ps 119:1-16;Prov 24;Acts 28
+05-25|2 Sam 10-11;Ps 119:17-32;Prov 25;Col 1-2
+05-26|2 Sam 12-13;Ps 119:33-48;Prov 26;Col 3-4
+05-27|2 Sam 14-15;Ps 119:49-64;Prov 27;Heb 1-2
+05-28|2 Sam 16-17;Ps 119:65-80;Prov 28;Heb 3-5
+05-29|2 Sam 18;Ps 119:81-96;Prov 29;Heb 6-7
+05-30|2 Sam 19-20;Ps 119:97-112;Prov 30;Heb 8-9
+05-31|2 Sam 21-22;Ps 119:113-128;Prov 31;Heb 10
+06-01|2 Sam 23-24;Ps 119:129-144;Prov 1;Heb 11
+06-02|1 Chr 1-2;Ps 119:145-160;Prov 2;Heb 12-13
+06-03|1 Chr 3-5;Ps 119:161-176;Prov 3;Titus
+06-04|1 Chr 6;Ps 120;Prov 4;Philemon
+06-05|1 Chr 7-8;Ps 121;Prov 5;1 Tim 1-3
+06-06|1 Chr 9-10;Ps 122;Prov 6;1 Tim 4-6
+06-07|1 Chr 11-12;Ps 123-124;Prov 7;2 Tim 1-2
+06-08|1 Chr 13-15;Ps 125-126;Prov 8;2 Tim 3-4
+06-09|1 Chr 16-17;Ps 127;Prov 9;1 Pet 1-2
+06-10|1 Chr 18-20;Ps 128;Prov 10;1 Pet 3-5
+06-11|1 Chr 21-22;Ps 129;Prov 11;2 Pet
+06-12|1 Chr 23-25;Ps 130-131;Prov 12;1 John 1-2
+06-13|1 Chr 26-27;Ps 132;Prov 13;1 John 3-5
+06-14|1 Chr 28-29;Ps 133-134;Prov 14;2 John + 3 John
+06-15|1 Kgs 1;Ps 135;Prov 15;Jude
+06-16|1 Kgs 2;Ps 136;Prov 16;Rev 1
+06-17|1 Kgs 3-4;Ps 137;Prov 17;Rev 2
+06-18|1 Kgs 5-6;Ps 138;Prov 18;Rev 3
+06-19|1 Kgs 7;Ps 139;Prov 19;Rev 4-5
+06-20|1 Kgs 8;Ps 140;Prov 20;Rev 6-7
+06-21|1 Kgs 9-10;Ps 141;Prov 21;Rev 8-9
+06-22|1 Kgs 11;Ps 142;Prov 22;Rev 10-11
+06-23|1 Kgs 12-13;Ps 143;Prov 23;Rev 12-13
+06-24|1 Kgs 14-15;Ps 144;Prov 24;Rev 14-15
+06-25|1 Kgs 16-17;Ps 145;Prov 25;Rev 16-17
+06-26|1 Kgs 18-19;Ps 146;Prov 26;Rev 18
+06-27|1 Kgs 20;Ps 147;Prov 27;Rev 19
+06-28|1 Kgs 21-22;Ps 148;Prov 28;Rev 20
+06-29|2 Chr 1-2;Ps 149;Prov 29;Rev 21
+06-30|2 Chr 3-4;Ps 150;Prov 30-31;Rev 22
+07-01|2 Chr 5-6;Ps 1;Prov 1;Matt 1-2
+07-02|2 Chr 7-8;Ps 2;Prov 2;Matt 3-4
+07-03|2 Chr 9-10;Ps 3;Prov 3;Matt 5
+07-04|2 Chr 11-13;Ps 4;Prov 4;Matt 6
+07-05|2 Chr 14-17;Ps 5;Prov 5;Matt 7-8
+07-06|2 Chr 18-19;Ps 6;Prov 6;Matt 9
+07-07|2 Chr 20-21;Ps 7;Prov 7;Matt 10
+07-08|2 Chr 22-23;Ps 8;Prov 8;Matt 11
+07-09|2 Chr 24-25;Ps 9;Prov 9;Matt 12
+07-10|2 Chr 26-28;Ps 10;Prov 10;Matt 13
+07-11|2 Chr 29-30;Ps 11;Prov 11;Matt 14
+07-12|2 Chr 31-32;Ps 12;Prov 12;Matt 15
+07-13|2 Chr 33-34;Ps 13;Prov 13;Matt 16-17
+07-14|2 Chr 35-36;Ps 14;Prov 14;Matt 18
+07-15|Song 1-4;Ps 15;Prov 15;Matt 19-20
+07-16|Song 5-8;Ps 16;Prov 16;Matt 21
+07-17|Eccl 1-2;Ps 17;Prov 17;Matt 22
+07-18|Eccl 3-5;Ps 18:1-15;Prov 18;Matt 23
+07-19|Eccl 6-7;Ps 18:16-36;Prov 19;Matt 24
+07-20|Eccl 8-9;Ps 18:37-50;Prov 20;Matt 25
+07-21|Eccl 10-12;Ps 19;Prov 21;Matt 26
+07-22|Joel;Ps 20;Prov 22;Matt 27
+07-23|Obad;Ps 21;Prov 23;Matt 28
+07-24|2 Kgs 1-2;Ps 22:1-21;Prov 24;Mark 1
+07-25|2 Kgs 3-4;Ps 22:22-31;Prov 25;Mark 2
+07-26|2 Kgs 5-6;Ps 23;Prov 26;Mark 3
+07-27|2 Kgs 7-8;Ps 24;Prov 27;Mark 4
+07-28|2 Kgs 9-10;Ps 25;Prov 28;Mark 5
+07-29|2 Kgs 11-12;Ps 26;Prov 29;Mark 6
+07-30|2 Kgs 13-14;Ps 27;Prov 30;Mark 7
+07-31|2 Kgs 15-16;Ps 28;Prov 31;Mark 8
+08-01|2 Kgs 17;Ps 29;Prov 1;Mark 9
+08-02|2 Kgs 18-19;Ps 30;Prov 2;Mark 10
+08-03|2 Kgs 20-21;Ps 31;Prov 3;Mark 11
+08-04|2 Kgs 22-23;Ps 32;Prov 4;Mark 12
+08-05|2 Kgs 24-25;Ps 33;Prov 5;Mark 13
+08-06|Jonah;Ps 34;Prov 6;Mark 14
+08-07|Amos 1-3;Ps 35:1-16;Prov 7;Mark 15
+08-08|Amos 4-6;Ps 35:17-28;Prov 8;Mark 16
+08-09|Amos 7-9;Ps 36;Prov 9;Luke 1
+08-10|Hos 1-4;Ps 37:1-22;Prov 10;Luke 2
+08-11|Hos 5-7;Ps 37:23-40;Prov 11;Luke 3
+08-12|Hos 8-10;Ps 38;Prov 12;Luke 4
+08-13|Hos 11-14;Ps 39;Prov 13;Luke 5
+08-14|Isa 1-2;Ps 40;Prov 14;Luke 6
+08-15|Isa 3-5;Ps 41;Prov 15;Luke 7
+08-16|Isa 6-8;Ps 42;Prov 16;Luke 8
+08-17|Isa 9-10;Ps 43;Prov 17;Luke 9
+08-18|Isa 11-13;Ps 44:1-8;Prov 18;Luke 10
+08-19|Isa 14-15;Ps 44:9-26;Prov 19;Luke 11
+08-20|Isa 16-18;Ps 45;Prov 20;Luke 12
+08-21|Isa 19-21;Ps 46;Prov 21;Luke 13
+08-22|Isa 22-23;Ps 47;Prov 22;Luke 14
+08-23|Isa 24-26;Ps 48;Prov 23;Luke 15
+08-24|Isa 27-28;Ps 49;Prov 24;Luke 16
+08-25|Isa 29-30;Ps 50;Prov 25;Luke 17
+08-26|Isa 31-33;Ps 51;Prov 26;Luke 18
+08-27|Isa 34-36;Ps 52;Prov 27;Luke 19
+08-28|Isa 37-38;Ps 53;Prov 28;Luke 20
+08-29|Isa 39-40;Ps 54;Prov 29;Luke 21
+08-30|Isa 41-42;Ps 55;Prov 30;Luke 22
+08-31|Isa 43-44;Ps 56;Prov 31;Luke 23
+09-01|Isa 45-46;Ps 57;Prov 1;Luke 24
+09-02|Isa 47-48;Ps 58;Prov 2;John 1
+09-03|Isa 49-50;Ps 59;Prov 3;John 2
+09-04|Isa 51-52;Ps 60;Prov 4;John 3
+09-05|Isa 53-55;Ps 61;Prov 5;John 4
+09-06|Isa 56-57;Ps 62;Prov 6;John 5
+09-07|Isa 58-59;Ps 63;Prov 7;John 6
+09-08|Isa 60-61;Ps 64;Prov 8;John 7
+09-09|Isa 62-64;Ps 65;Prov 9;John 8
+09-10|Isa 65;Ps 66;Prov 10;John 9
+09-11|Isa 66;Ps 67;Prov 11;John 10
+09-12|Mic 1-4;Ps 68:1-18;Prov 12;John 11
+09-13|Mic 5-7;Ps 68:19-35;Prov 13;John 12
+09-14|Hab;Ps 69:1-15;Prov 14;John 13
+09-15|Zeph;Ps 69:16-36;Prov 15;John 14-15
+09-16|Jer 1-2;Ps 70;Prov 16;John 16-17
+09-17|Jer 3;Ps 71:1-16;Prov 17;John 18
+09-18|Jer 4-5;Ps 71:17-24;Prov 18;John 19
+09-19|Jer 6-7;Ps 72;Prov 19;John 20-21
+09-20|Jer 8-9;Ps 73:1-14;Prov 20;Acts 1
+09-21|Jer 10-11;Ps 73:15-28;Prov 21;Acts 2
+09-22|Jer 12-13;Ps 74:1-11;Prov 22;Acts 3
+09-23|Jer 14-15;Ps 74:12-23;Prov 23;Acts 4
+09-24|Jer 16-17;Ps 75;Prov 24;Acts 5
+09-25|Jer 18-20;Ps 76;Prov 25;Acts 6
+09-26|Jer 21-22;Ps 77;Prov 26;Acts 7
+09-27|Jer 23-24;Ps 78:1-20;Prov 27;Acts 8
+09-28|Jer 25;Ps 78:21-33;Prov 28;Acts 9
+09-29|Jer 26-27;Ps 78:34-55;Prov 29;Acts 10
+09-30|Jer 28-29;Ps 78:56-72;Prov 30-31;Acts 11
+10-01|Jer 30-31;Ps 79;Prov 1;James 1-2
+10-02|Jer 32;Ps 80;Prov 2;James 3-5
+10-03|Jer 33-34;Ps 81;Prov 3;Acts 12
+10-04|Jer 35-36;Ps 82;Prov 4;Acts 13-14
+10-05|Jer 37-38;Ps 83;Prov 5;Acts 15
+10-06|Jer 39-40;Ps 84;Prov 6;Gal 1-2
+10-07|Jer 41-42;Ps 85;Prov 7;Gal 3-4
+10-08|Jer 43-44;Ps 86;Prov 8;Gal 5-6
+10-09|Jer 45-47;Ps 87;Prov 9;Acts 16
+10-10|Jer 48;Ps 88;Prov 10;Phil 1-2
+10-11|Jer 49;Ps 89:1-18;Prov 11;Phil 3-4
+10-12|Jer 50;Ps 89:19-37;Prov 12;Acts 17
+10-13|Jer 51;Ps 89:38-52;Prov 13;1 Thess 1-3
+10-14|Jer 52;Ps 90;Prov 14;1 Thess 4-5
+10-15|Dan 1;Ps 91;Prov 15;2 Thess
+10-16|Dan 2;Ps 92;Prov 16;Acts 18
+10-17|Dan 3;Ps 93;Prov 17;1 Cor 1-2
+10-18|Dan 4;Ps 94;Prov 18;1 Cor 3-4
+10-19|Dan 5;Ps 95;Prov 19;1 Cor 5-6
+10-20|Dan 6-7;Ps 96;Prov 20;1 Cor 7-8
+10-21|Dan 8;Ps 97;Prov 21;1 Cor 9-10
+10-22|Dan 9-10;Ps 98;Prov 22;1 Cor 11-12
+10-23|Dan 11-12;Ps 99;Prov 23;1 Cor 13-14
+10-24|Job 1-3;Ps 100;Prov 24;1 Cor 15
+10-25|Job 4-5;Ps 101;Prov 25;1 Cor 16
+10-26|Job 6-8;Ps 102:1-10;Prov 26;2 Cor 1-2
+10-27|Job 9-11;Ps 102:11-17;Prov 27;2 Cor 3-5
+10-28|Job 12-14;Ps 102:18-28;Prov 28;2 Cor 6-7
+10-29|Job 15-17;Ps 103;Prov 29;2 Cor 8-9
+10-30|Job 18-20;Ps 104:1-17;Prov 30;2 Cor 10-11
+10-31|Job 21-23;Ps 104:18-35;Prov 31;2 Cor 12-13
+11-01|Job 24-27;Ps 105:1-15;Prov 1;Acts 19
+11-02|Job 28-30;Ps 105:16-45;Prov 2;Acts 20
+11-03|Job 31-32;Ps 106:1-16;Prov 3;Eph 1-2
+11-04|Job 33-34;Ps 106:17-33;Prov 4;Eph 3-4
+11-05|Job 35-37;Ps 106:34-48;Prov 5;Eph 5-6
+11-06|Job 38-39;Ps 107:1-22;Prov 6;Rom 1
+11-07|Job 40-42;Ps 107:23-43;Prov 7;Rom 2-3
+11-08|Ezek 1-2;Ps 108;Prov 8;Rom 4-5
+11-09|Ezek 3-5;Ps 109:1-13;Prov 9;Rom 6-7
+11-10|Ezek 6-7;Ps 109:14-31;Prov 10;Rom 8
+11-11|Ezek 8-10;Ps 110;Prov 11;Rom 9-10
+11-12|Ezek 11-12;Ps 111;Prov 12;Rom 11-12
+11-13|Ezek 13-15;Ps 112;Prov 13;Rom 13-14
+11-14|Ezek 16;Ps 113;Prov 14;Rom 15
+11-15|Ezek 17;Ps 114;Prov 15;Rom 16
+11-16|Ezek 18-19;Ps 115;Prov 16;Acts 21
+11-17|Ezek 20;Ps 116;Prov 17;Acts 22
+11-18|Ezek 21;Ps 117;Prov 18;Acts 23
+11-19|Ezek 22;Ps 118:1-14;Prov 19;Acts 24
+11-20|Ezek 23;Ps 118:15-29;Prov 20;Acts 25
+11-21|Ezek 24-25;Ps 119:1-16;Prov 21;Acts 26
+11-22|Ezek 26;Ps 119:17-32;Prov 22;Acts 27
+11-23|Ezek 27;Ps 119:33-48;Prov 23;Acts 28
+11-24|Ezek 28;Ps 119:49-64;Prov 24;Col 1-2
+11-25|Ezek 29-30;Ps 119:65-80;Prov 25;Col 3-4
+11-26|Ezek 31-32;Ps 119:81-96;Prov 26;Heb 1-2
+11-27|Ezek 33;Ps 119:97-112;Prov 27;Heb 3-5
+11-28|Ezek 34-35;Ps 119:113-128;Prov 28;Heb 6-7
+11-29|Ezek 36;Ps 119:129-144;Prov 29;Heb 8-9
+11-30|Ezek 37;Ps 119:145-160;Prov 30-31;Heb 10
+12-01|Ezek 38-39;Ps 119:161-176;Prov 1;Heb 11
+12-02|Ezek 40;Ps 120;Prov 2;Heb 12-13
+12-03|Ezek 41-42;Ps 121;Prov 3;Titus
+12-04|Ezek 43-44;Ps 122;Prov 4;Philemon
+12-05|Ezek 45-46;Ps 123;Prov 5;1 Tim 1-2
+12-06|Ezek 47-48;Ps 124;Prov 6;1 Tim 3-4
+12-07|Lam 1-2;Ps 125;Prov 7;1 Tim 5-6
+12-08|Lam 3;Ps 126;Prov 8;2 Tim 1-2
+12-09|Lam 4-5;Ps 127;Prov 9;2 Tim 3-4
+12-10|Nah;Ps 128;Prov 10;1 Pet 1-2
+12-11|Ezra 1-2;Ps 129;Prov 11;1 Pet 3-5
+12-12|Ezra 3-4;Ps 130;Prov 12;2 Pet
+12-13|Ezra 5-6;Ps 131;Prov 13;1 John 1-2
+12-14|Ezra 7-8;Ps 132;Prov 14;1 John 3-5
+12-15|Ezra 9-10;Ps 133-134;Prov 15;2 John + 3 John
+12-16|Zech 1-3;Ps 135;Prov 16;Jude
+12-17|Zech 4-7;Ps 136;Prov 17;Rev 1
+12-18|Zech 8-9;Ps 137;Prov 18;Rev 2
+12-19|Zech 10-12;Ps 138;Prov 19;Rev 3
+12-20|Zech 13-14;Ps 139;Prov 20;Rev 4-5
+12-21|Hag;Ps 140;Prov 21;Rev 6-7
+12-22|Neh 1-2;Ps 141;Prov 22;Rev 8-9
+12-23|Neh 3-4;Ps 142;Prov 23;Rev 10-11
+12-24|Neh 5-6;Ps 143;Prov 24;Rev 12-13
+12-25|Neh 7-8;Ps 144;Prov 25;Rev 14-15
+12-26|Neh 9-10;Ps 145;Prov 26;Rev 16-17
+12-27|Neh 11-13;Ps 146;Prov 27;Rev 18
+12-28|Esth 1-3;Ps 147;Prov 28;Rev 19
+12-29|Esth 4-7;Ps 148;Prov 29;Rev 20
+12-30|Esth 8-10;Ps 149;Prov 30;Rev 21
+12-31|Mal;Ps 150;Prov 31;Rev 22

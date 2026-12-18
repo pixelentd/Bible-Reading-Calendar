@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#7B4B2A"/>
+  <g id="art">
+    <path d="M256 168 C218 146 158 140 104 152 L104 350 C158 338 218 344 256 366 Z" fill="#FAF6EE"/>
+    <path d="M256 168 C294 146 354 140 408 152 L408 350 C354 338 294 344 256 366 Z" fill="#F1E4D2"/>
+    <g stroke="#C9B49A" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M134 196 C170 189 205 191 232 201"/>
+      <path d="M134 228 C170 221 205 223 232 233"/>
+      <path d="M134 260 C170 253 205 255 232 265"/>
+      <path d="M134 292 C170 285 205 287 232 297"/>
+      <path d="M280 201 C307 191 342 189 378 196"/>
+      <path d="M280 233 C307 223 342 221 378 228"/>
+      <path d="M280 265 C307 255 342 253 378 260"/>
+    </g>
+    <path d="M318 300 L318 404 L336 386 L354 404 L354 300 Z" fill="#D9A84E"/>
+  </g>
+</svg>
