@@ -32,6 +32,18 @@ function save() {
   localStorage.setItem(STORE_KEY, JSON.stringify(S));
 }
 
+/* Ask the browser to keep this app's data permanently, so Chrome never clears
+   progress on its own when the phone is low on space. Chrome grants this without
+   a prompt for installed apps and sites the person uses often. */
+let storageKept = false;
+async function keepStorage() {
+  try {
+    if (storageKept || !navigator.storage || !navigator.storage.persist) return storageKept;
+    storageKept = await navigator.storage.persisted() || await navigator.storage.persist();
+  } catch (e) { /* not supported */ }
+  return storageKept;
+}
+
 /* ---------------- Dates ---------------- */
 
 const pad = n => String(n).padStart(2, '0');
@@ -69,6 +81,7 @@ function setRead(s, i, value) {
   m = value ? (m | (1 << i)) : (m & ~(1 << i));
   if (m) S.done[s] = m; else delete S.done[s];
   save();
+  if (value && !storageKept) keepStorage();
   updateBadge();
 }
 
@@ -433,6 +446,7 @@ function viewSettings() {
         <button class="btn" data-action="restore">Restore backup</button>
       </div>
       <input type="file" id="restore-file" accept="application/json,.json" hidden>
+      <p class="fine" id="storage-status" style="margin:.8rem 0 0"></p>
     </section>
 
     ${standalone ? '' : `
@@ -544,6 +558,13 @@ function setFont(v) {
 }
 
 function bindSettings() {
+  keepStorage().then(kept => {
+    const el = document.getElementById('storage-status');
+    if (!el || !navigator.storage || !navigator.storage.persist) return;
+    el.textContent = kept
+      ? '✓ Progress is saved permanently on this phone.'
+      : 'Chrome may clear progress if the phone runs very low on space. Installing the app to the home screen usually prevents this.';
+  });
   const range = document.getElementById('font-range');
   range.addEventListener('input', () => {
     setFont(+range.value);
@@ -685,6 +706,7 @@ async function start() {
   }
   updateBadge();
   route();
+  keepStorage();
 }
 
 if ('serviceWorker' in navigator) {
