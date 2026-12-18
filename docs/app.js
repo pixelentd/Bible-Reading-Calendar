@@ -136,6 +136,7 @@ const refHtml = label => esc(label).replace(/\u2013/g, '\u2060\u2013\u2060');
 const CHECK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const PREV_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
 const NEXT_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+const SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg>';
 
 let toastTimer = null;
 function toast(msg) {
@@ -186,6 +187,10 @@ function viewDay(s) {
   const sub = readings ? `${d.getFullYear()} · Day ${planDayNumber(s)} of 365` : `${d.getFullYear()} · Leap day`;
 
   let html = `
+    <div class="top-bar">
+      <span class="app-name">Daily Bible Reading</span>
+      <a class="icon-btn" href="#/search" aria-label="Search the Bible">${SEARCH_SVG}</a>
+    </div>
     <header class="day-head">
       <a class="icon-btn" href="#/day/${prev}" aria-label="Previous day">${PREV_SVG}</a>
       <div class="day-title">
@@ -684,7 +689,8 @@ window.addEventListener('beforeinstallprompt', e => {
 });
 
 // A new screen starts at the top (rerender() keeps the position for in-place updates).
-window.addEventListener('hashchange', () => { route(); if (!document.body.classList.contains('in-reader')) window.scrollTo(0, 0); });
+let navCount = 0;
+window.addEventListener('hashchange', () => { navCount++; route(); if (!document.body.classList.contains('in-reader')) window.scrollTo(0, 0); });
 
 // When the app is reopened on a new day, move "Today" forward.
 document.addEventListener('visibilitychange', () => {

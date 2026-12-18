@@ -607,3 +607,9 @@ mark { background: color-mix(in srgb, var(--gold) 35%, transparent); color: inhe
 .row.bookmark .txt { color: var(--ink); text-decoration: none; }
 .row.bookmark .icon-btn { width: 2.6rem; height: 2.6rem; font-size: 1rem; color: var(--muted); }
 body:has(.verse-sheet) .toast { bottom: calc(env(safe-area-inset-bottom) + 5.5rem); }
+
+/* ---------- Today: top bar with quick search ---------- */
+
+.top-bar { display: flex; align-items: center; gap: .75rem; margin: -.25rem 0 .2rem; }
+.top-bar .app-name { flex: 1; font-family: var(--serif); font-weight: 600; color: var(--accent); font-size: 1rem; }
+.top-bar .icon-btn { width: 2.75rem; height: 2.75rem; }

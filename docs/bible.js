@@ -185,7 +185,7 @@ function viewSearch(q) {
   const seg = (val, label) => `<button data-action="scope" data-value="${val}" aria-pressed="${searchScope === val}">${label}</button>`;
   return `
     <header class="month-head">
-      <a class="icon-btn" href="#/bible" aria-label="Back to books">${PREV_SVG}</a>
+      <button class="icon-btn" data-action="back" aria-label="Back">${PREV_SVG}</button>
       <h1>Search</h1>
       <span style="width:3rem"></span>
     </header>
@@ -196,7 +196,10 @@ function viewSearch(q) {
 
 async function fillSearch(q) {
   const el = document.getElementById('results');
-  if (!q.trim()) { el.innerHTML = ''; return; }
+  if (!q.trim()) {
+    el.innerHTML = '<p class="fine search-hint" style="margin-top:0">Search a word like “mercy”, a phrase, or a verse like John 3:16.</p>';
+    return;
+  }
   let html = '';
   const ref = parseReference(q);
   if (ref) {
@@ -247,6 +250,7 @@ function routeBible(parts) {
     setActiveTab('bible');
     $main().innerHTML = viewSearch(q);
     fillSearch(q);
+    if (!q.trim()) document.querySelector('[data-search] input').focus();   // ready to type
     return true;
   }
   if (parts[0] === 'bookmarks') {
@@ -283,12 +287,20 @@ document.addEventListener('submit', e => {
   form.q.blur();
   searchLimit = SEARCH_PAGE;
   const target = '#/search/' + encodeURIComponent(q);
-  if (location.hash === target) rerender(); else location.hash = target;
+  if (location.hash === target) rerender();
+  // A new search replaces the current search screen, so one Back returns to where search was opened.
+  else if (location.hash.startsWith('#/search')) location.replace(target);
+  else location.hash = target;
 });
 
 document.addEventListener('click', e => {
-  const el = e.target.closest('[data-action="scope"], [data-action="more"]');
+  const el = e.target.closest('[data-action="scope"], [data-action="more"], [data-action="back"]');
   if (!el) return;
+  if (el.dataset.action === 'back') {
+    // Return to wherever search was opened from (Today or the Bible tab).
+    if (navCount > 0) history.back(); else location.hash = '#/bible';
+    return;
+  }
   if (el.dataset.action === 'scope') { searchScope = el.dataset.value; searchLimit = SEARCH_PAGE; }
   else searchLimit += SEARCH_PAGE;
   rerender();
