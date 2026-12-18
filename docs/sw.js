@@ -7,6 +7,7 @@ const SHELL = [
   './',
   'index.html',
   'styles.css',
+  'bible.js',
   'app.js',
   'manifest.webmanifest',
   'icons/icon.svg',

@@ -462,6 +462,7 @@ function route() {
     if (readingsFor(parts[1])) fillScripture(parts[1], +parts[2]);
     return;
   }
+  if (routeBible(parts)) return;
   if (parts[0] === 'calendar') {
     setActiveTab('calendar');
     const ym = /^\d{4}-\d{2}$/.test(parts[1] || '') ? parts[1] : today.slice(0, 7);

@@ -7,6 +7,8 @@ Each day has four readings: Old Testament, Psalms, Proverbs and New Testament.
 
 - **Today:** the day's four readings. Tap the circle to check one off, or tap the card to read it.
 - **Reader:** full KJV text, with A−/A+ text size buttons. "Mark as read" moves on to the next reading.
+- **Bible:** read anywhere. Pick a book, then a chapter, and move chapter to chapter. It remembers where you left off.
+- **Search:** find words or phrases across the whole Bible (or just the Old or New Testament), or jump straight to a verse like `John 3:16`, `ps 23` or `1 jn 4:8`.
 - **Calendar:** each month at a glance. Green means all read, amber means partly read, red means not read yet.
 - **Catch Up:** every missed day since the start date, with what's left to read.
 - **Settings:** text size, Light/Sepia/Dark colors, a daily reminder (added to the phone's calendar), start date, and backup/restore of progress.
@@ -21,6 +23,7 @@ plan.txt              The 365-day plan, transcribed from the wall calendar
 tools/build_data.py   Builds docs/data from plan.txt + the KJV source, and checks coverage
 docs/                 The web app (this folder is what gets hosted; GitHub Pages serves /docs)
   index.html, styles.css, app.js
+  bible.js            Free reading (books, chapters) and search
   sw.js               Offline support: saves the app and the whole Bible on the phone
   manifest.webmanifest, icons/
   data/plan.json, data/books.json, data/kjv/NN.json
