@@ -564,7 +564,7 @@ body.in-reader .toast { bottom: calc(env(safe-area-inset-bottom) + 1.5rem); }
 .row.continue { background: var(--accent-soft); border-color: transparent; margin-bottom: .4rem; }
 .row.continue small { margin: 0 0 .1rem; }
 .row.result { align-items: flex-start; }
-.row.result .vt { display: block; font-family: var(--serif); font-size: 1.05rem; line-height: 1.5; margin-top: .25rem; color: var(--ink); }
+.row.result .vt, .row.bookmark .vt { display: block; font-family: var(--serif); font-size: 1.05rem; line-height: 1.5; margin-top: .25rem; color: var(--ink); }
 mark { background: color-mix(in srgb, var(--gold) 35%, transparent); color: inherit; border-radius: 3px; padding: 0 .1em; }
 
 .scripture p.v { scroll-margin-top: 6rem; border-radius: 8px; }
@@ -574,3 +574,36 @@ mark { background: color-mix(in srgb, var(--gold) 35%, transparent); color: inhe
 .chapter-nav .btn { min-width: 0; font-size: .92rem; padding: .6rem .7rem; }
 .row.continue .vt { display: block; font-family: var(--serif); font-size: 1.05rem; line-height: 1.5; margin-top: .3rem; color: var(--ink); }
 .search-hint { margin: -.5rem .5rem 1rem; }
+
+/* ---------- Bookmarks ---------- */
+
+.scripture p.v[data-b] { cursor: pointer; }
+.scripture p.v.bm { box-shadow: inset 4px 0 0 var(--gold); padding-left: .7rem; }
+.scripture p.v.sel { background: var(--accent-soft); }
+.scripture p.v.bm, .scripture p.v.sel { border-radius: 4px 8px 8px 4px; }
+
+.verse-sheet {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: .8rem 1rem calc(env(safe-area-inset-bottom) + .8rem);
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 -6px 24px rgba(40, 25, 10, .18);
+  animation: sheet-in .18s ease-out;
+}
+@keyframes sheet-in { from { transform: translateY(100%); } }
+.verse-sheet .vs-ref { flex: 1; min-width: 0; font-family: var(--serif); font-weight: 600; font-size: 1.1rem; }
+.verse-sheet .btn svg, .bm-icon svg, .bm-big svg { width: 1.2em; height: 1.2em; fill: currentColor; }
+.bm-icon { color: var(--gold); font-size: 1.4rem; display: grid; }
+.bm-big { color: var(--gold); font-size: 2.6rem; }
+.row.bookmark { align-items: flex-start; padding-right: .6rem; }
+.row.bookmark .txt { color: var(--ink); text-decoration: none; }
+.row.bookmark .icon-btn { width: 2.6rem; height: 2.6rem; font-size: 1rem; color: var(--muted); }
+body:has(.verse-sheet) .toast { bottom: calc(env(safe-area-inset-bottom) + 5.5rem); }

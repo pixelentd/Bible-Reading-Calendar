@@ -9,6 +9,7 @@ Each day has four readings: Old Testament, Psalms, Proverbs and New Testament.
 - **Reader:** full KJV text, with A−/A+ text size buttons. "Mark as read" moves on to the next reading.
 - **Bible:** read anywhere. Pick a book, then a chapter, and move chapter to chapter. It remembers where you left off.
 - **Search:** find words or phrases across the whole Bible (or just the Old or New Testament), or jump straight to a verse like `John 3:16`, `ps 23` or `1 jn 4:8`.
+- **Bookmarks:** tap any verse while reading, then **Bookmark**. Saved verses get a gold marker and are listed under **Bible → Bookmarks**. They're included in backups.
 - **Calendar:** each month at a glance. Green means all read, amber means partly read, red means not read yet.
 - **Catch Up:** every missed day since the start date, with what's left to read.
 - **Settings:** text size, Light/Sepia/Dark colors, a daily reminder (added to the phone's calendar), start date, and backup/restore of progress.

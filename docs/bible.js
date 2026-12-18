@@ -35,11 +35,16 @@ function viewBibleHome() {
         <span class="txt"><small>Continue reading</small><strong>${esc(bookTitle(last.b, last.c))}</strong></span>
         <span class="chev">›</span>
       </a>` : ''}
+    <a class="row" href="#/bookmarks">
+      <span class="bm-icon" aria-hidden="true">${RIBBON_SVG}</span>
+      <span class="txt"><strong>Bookmarks</strong><small>${bookmarkCountLabel()}</small></span>
+      <span class="chev">›</span>
+    </a>
     <h2 class="section-title">Old Testament</h2>
     ${grid(0, OT_COUNT)}
     <h2 class="section-title">New Testament</h2>
     ${grid(OT_COUNT, BOOKS.length)}
-    <p class="foot-note fine">King James Version</p>`;
+    <p class="foot-note fine">Tip: while reading, tap any verse to bookmark it.<br>King James Version</p>`;
 }
 
 function viewChapters(b) {
@@ -88,14 +93,12 @@ async function fillChapter(b, c, verse) {
     const text = await loadBook(b);
     const verses = text[c - 1];
     let html = `<h2>${esc(bookTitle(b, c))}</h2>`;
-    verses.forEach((t, i) => {
-      html += `<p class="v${i + 1 === verse ? ' hl' : ''}" id="v${i + 1}"><sup>${i + 1}</sup>${esc(t)}</p>`;
-    });
+    verses.forEach((t, i) => { html += verseHtml(b, c, i + 1, t, i + 1 === verse); });
     if (!document.body.contains(el)) return;
     el.innerHTML = html;
     el.removeAttribute('aria-busy');
     if (verse) {
-      const target = document.getElementById('v' + verse);
+      const target = document.getElementById(`v-${b}-${c}-${verse}`);
       if (target) target.scrollIntoView({ block: 'center' });
     }
   } catch (e) {
@@ -246,6 +249,12 @@ function routeBible(parts) {
     fillSearch(q);
     return true;
   }
+  if (parts[0] === 'bookmarks') {
+    setActiveTab('bible');
+    $main().innerHTML = viewBookmarks();
+    fillBookmarks();
+    return true;
+  }
   if (parts[0] !== 'bible') return false;
   const b = /^\d+$/.test(parts[1] || '') ? +parts[1] : -1;
   const c = /^\d+$/.test(parts[2] || '') ? +parts[2] : 0;
@@ -284,3 +293,143 @@ document.addEventListener('click', e => {
   else searchLimit += SEARCH_PAGE;
   rerender();
 });
+
+/* ---------------- Bookmarks ---------------- */
+
+const RIBBON_SVG = '<svg viewBox="0 0 24 24"><path d="M7 3.5h10a1 1 0 0 1 1 1V21l-6-4.2L6 21V4.5a1 1 0 0 1 1-1z"/></svg>';
+const bmKey = (b, c, v) => `${b}:${c}:${v}`;
+
+function bookmarkSet() {
+  return new Set((S.bookmarks || []).map(x => bmKey(x.b, x.c, x.v)));
+}
+function isBookmarked(b, c, v) {
+  return (S.bookmarks || []).some(x => x.b === b && x.c === c && x.v === v);
+}
+function bookmarkCountLabel() {
+  const n = (S.bookmarks || []).length;
+  return n ? `${n} saved ${n === 1 ? 'verse' : 'verses'}` : 'Tap a verse while reading to save it';
+}
+
+/** Keep only well-formed bookmarks that point at real verses (used by restore). */
+function cleanBookmarks(list) {
+  const seen = new Set();
+  return list.filter(x => {
+    if (!x || !Number.isInteger(x.b) || !Number.isInteger(x.c) || !Number.isInteger(x.v)) return false;
+    if (x.b < 0 || x.b >= BOOKS.length || x.c < 1 || x.c > BOOKS[x.b].chapters || x.v < 1) return false;
+    const k = bmKey(x.b, x.c, x.v);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  }).map(x => ({ b: x.b, c: x.c, v: x.v, t: Number(x.t) || Date.now() }));
+}
+
+function toggleBookmark(b, c, v) {
+  const on = !isBookmarked(b, c, v);
+  if (on) S.bookmarks = [...(S.bookmarks || []), { b, c, v, t: Date.now() }];
+  else S.bookmarks = S.bookmarks.filter(x => !(x.b === b && x.c === c && x.v === v));
+  save();
+  return on;
+}
+
+/** One verse, tappable for bookmarking. Used by both the Bible reader and the daily readings. */
+function verseHtml(b, c, v, text, highlighted) {
+  const cls = ['v'];
+  if (highlighted) cls.push('hl');
+  if (isBookmarked(b, c, v)) cls.push('bm');
+  return `<p class="${cls.join(' ')}" id="v-${b}-${c}-${v}" data-b="${b}" data-c="${c}" data-v="${v}"><sup>${v}</sup>${esc(text)}</p>`;
+}
+
+/* The bar that appears when a verse is tapped. */
+let sheetVerse = null;
+
+function openVerseSheet(p) {
+  closeVerseSheet();
+  const b = +p.dataset.b, c = +p.dataset.c, v = +p.dataset.v;
+  sheetVerse = { b, c, v, el: p };
+  p.classList.add('sel');
+  const on = isBookmarked(b, c, v);
+  const sheet = document.createElement('div');
+  sheet.className = 'verse-sheet';
+  sheet.id = 'verse-sheet';
+  sheet.setAttribute('role', 'dialog');
+  sheet.setAttribute('aria-label', `${bookTitle(b, c)}:${v}`);
+  sheet.innerHTML = `
+    <div class="vs-ref">${esc(bookTitle(b, c))}:${v}</div>
+    <button class="btn ${on ? '' : 'primary'}" data-action="bm-toggle">${RIBBON_SVG}<span>${on ? 'Remove bookmark' : 'Bookmark'}</span></button>
+    <button class="icon-btn" data-action="bm-close" aria-label="Close">✕</button>`;
+  document.body.appendChild(sheet);
+}
+
+function closeVerseSheet() {
+  const sheet = document.getElementById('verse-sheet');
+  if (sheet) sheet.remove();
+  if (sheetVerse && sheetVerse.el) sheetVerse.el.classList.remove('sel');
+  sheetVerse = null;
+}
+
+document.addEventListener('click', e => {
+  const action = e.target.closest('[data-action="bm-toggle"], [data-action="bm-close"], [data-action="bm-remove"]');
+  if (action) {
+    const a = action.dataset.action;
+    if (a === 'bm-toggle' && sheetVerse) {
+      const { b, c, v, el } = sheetVerse;
+      const on = toggleBookmark(b, c, v);
+      el.classList.toggle('bm', on);
+      toast(on ? `Bookmarked ${bookTitle(b, c)}:${v}` : 'Bookmark removed');
+      closeVerseSheet();
+    } else if (a === 'bm-close') {
+      closeVerseSheet();
+    } else if (a === 'bm-remove') {
+      const [b, c, v] = action.dataset.key.split(':').map(Number);
+      if (confirm(`Remove the bookmark for ${bookTitle(b, c)}:${v}?`)) {
+        toggleBookmark(b, c, v);
+        rerender();
+        toast('Bookmark removed');
+      }
+    }
+    return;
+  }
+  const verse = e.target.closest('.scripture p.v[data-b]');
+  if (verse) {
+    if (sheetVerse && sheetVerse.el === verse) closeVerseSheet();
+    else openVerseSheet(verse);
+    return;
+  }
+  if (sheetVerse && !e.target.closest('#verse-sheet')) closeVerseSheet();
+});
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeVerseSheet(); });
+
+function viewBookmarks() {
+  const n = (S.bookmarks || []).length;
+  return `
+    <header class="month-head">
+      <a class="icon-btn" href="#/bible" aria-label="Back to books">${PREV_SVG}</a>
+      <h1>Bookmarks</h1>
+      <span style="width:3rem"></span>
+    </header>
+    ${n ? `<p class="page-sub" style="text-align:center">${n} saved ${n === 1 ? 'verse' : 'verses'}, newest first</p>
+      <div class="list" id="bookmarks"><p class="loading" style="margin-top:2rem">Loading…</p></div>`
+    : `<div class="empty"><div class="big bm-big">${RIBBON_SVG}</div><h2>No bookmarks yet</h2>
+       <p>While reading, tap any verse, then tap <strong>Bookmark</strong>. Your favorite verses will be saved here.</p></div>`}`;
+}
+
+async function fillBookmarks() {
+  const el = document.getElementById('bookmarks');
+  if (!el) return;
+  const list = [...S.bookmarks].sort((x, y) => y.t - x.t);
+  try {
+    const books = new Map();
+    for (const b of new Set(list.map(x => x.b))) books.set(b, await loadBook(b));
+    if (!document.body.contains(el)) return;
+    el.innerHTML = list.map(({ b, c, v }) => {
+      const text = (books.get(b)[c - 1] || [])[v - 1] || '';
+      return `<div class="row bookmark">
+        <a class="txt" href="#/bible/${b}/${c}/${v}"><strong>${esc(bookTitle(b, c))}:${v}</strong><span class="vt">${esc(text)}</span></a>
+        <button class="icon-btn" data-action="bm-remove" data-key="${bmKey(b, c, v)}" aria-label="Remove bookmark for ${esc(bookTitle(b, c))}:${v}">✕</button>
+      </div>`;
+    }).join('');
+  } catch (e) {
+    if (document.body.contains(el)) el.innerHTML = `<div class="empty"><h2>Couldn't load the verses</h2><p>Check your internet connection and try again.</p></div>`;
+  }
+}

@@ -19,7 +19,7 @@ let lastRenderedDay = null;
 const S = loadState();
 
 function defaults() {
-  return { startDate: null, done: {}, fontScale: 1, theme: 'light', reminderTime: '07:00' };
+  return { startDate: null, done: {}, fontScale: 1, theme: 'light', reminderTime: '07:00', bookmarks: [] };
 }
 function loadState() {
   try {
@@ -305,7 +305,7 @@ async function fillScripture(s, i) {
         html += `<h2>${esc(title)}</h2>`;
         if (from !== 1 || to !== verses.length) html += `<p class="range">Verses ${from}–${to}</p>`;
         for (let v = from; v <= to; v++) {
-          html += `<p class="v"><sup>${v}</sup>${esc(verses[v - 1])}</p>`;
+          html += verseHtml(p.b, c, v, verses[v - 1]);
         }
       }
     }
@@ -440,7 +440,7 @@ function viewSettings() {
 
     <section class="card setting">
       <h2>Back up progress</h2>
-      <p>Your checkmarks are saved on this phone. Save a backup file to keep them safe, or to move them to a new phone.</p>
+      <p>Your checkmarks and bookmarks are saved on this phone. Save a backup file to keep them safe, or to move them to a new phone.</p>
       <div class="btn-row">
         <button class="btn" data-action="backup">Save backup</button>
         <button class="btn" data-action="restore">Restore backup</button>
@@ -463,6 +463,7 @@ function viewSettings() {
 /* ---------------- Router ---------------- */
 
 function route() {
+  closeVerseSheet();
   const h = location.hash.replace(/^#\/?/, '');
   const parts = h.split('/').filter(Boolean);
   const today = todayIso();
@@ -592,9 +593,10 @@ function bindSettings() {
       }
       S.done = clean;
       if (data.startDate && isValidIso(data.startDate)) S.startDate = data.startDate;
+      if (Array.isArray(data.bookmarks)) S.bookmarks = cleanBookmarks(data.bookmarks);
       save();
       updateBadge();
-      toast(`Restored ${Object.keys(clean).length} days of progress`);
+      toast(`Restored ${Object.keys(clean).length} days of progress and ${S.bookmarks.length} bookmarks`);
       rerender();
     } catch (err) {
       toast("That file isn't a backup from this app");
@@ -668,7 +670,7 @@ function downloadIcs() {
 }
 
 function downloadBackup() {
-  const data = { app: 'daily-bible-reading', version: 1, savedAt: new Date().toISOString(), startDate: S.startDate, done: S.done };
+  const data = { app: 'daily-bible-reading', version: 1, savedAt: new Date().toISOString(), startDate: S.startDate, done: S.done, bookmarks: S.bookmarks };
   download(`bible-reading-backup-${todayIso()}.json`, 'application/json', JSON.stringify(data, null, 1));
   toast('Backup saved to Downloads');
 }
@@ -681,7 +683,8 @@ window.addEventListener('beforeinstallprompt', e => {
   if (location.hash.startsWith('#/settings')) rerender();
 });
 
-window.addEventListener('hashchange', route);
+// A new screen starts at the top (rerender() keeps the position for in-place updates).
+window.addEventListener('hashchange', () => { route(); if (!document.body.classList.contains('in-reader')) window.scrollTo(0, 0); });
 
 // When the app is reopened on a new day, move "Today" forward.
 document.addEventListener('visibilitychange', () => {
