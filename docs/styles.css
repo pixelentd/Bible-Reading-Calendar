@@ -615,3 +615,31 @@ body:has(.verse-sheet) .toast { bottom: calc(env(safe-area-inset-bottom) + 5.5re
 .top-bar { display: flex; align-items: center; gap: .75rem; margin: -.25rem 0 .2rem; }
 .top-bar .app-name { flex: 1; font-family: var(--serif); font-weight: 600; color: var(--accent); font-size: 1rem; }
 .top-bar .icon-btn { width: 2.75rem; height: 2.75rem; }
+
+/* ---------- Phone held sideways: wider text, slimmer bars ---------- */
+
+@media (orientation: landscape) and (max-height: 520px) and (min-width: 520px) {
+  main {
+    --side-l: max(1.25rem, env(safe-area-inset-left));
+    --side-r: max(1.25rem, env(safe-area-inset-right));
+    max-width: 860px;
+    padding-left: var(--side-l);
+    padding-right: var(--side-r);
+    padding-bottom: calc(env(safe-area-inset-bottom) + 4.5rem);
+  }
+  .reader-bar {
+    margin-left: calc(-1 * var(--side-l));
+    margin-right: calc(-1 * var(--side-r));
+    padding: calc(env(safe-area-inset-top) + .3rem) var(--side-r) .3rem var(--side-l);
+  }
+  .reader-bar .icon-btn { width: 40px; height: 40px; }
+  .scripture p.v { scroll-margin-top: 4.5rem; }
+  .tabbar { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  .tabbar a { flex-direction: row; justify-content: center; gap: 7px; padding: 11px 0; font-size: 12.5px; }
+  .tabbar svg { width: 20px; height: 20px; }
+  .tabbar .badge { position: static; }
+  .month-head { margin: 0 0 .5rem; }
+  .cal { gap: 2px .3rem; padding: .3rem .6rem; }
+  .cal .cell { aspect-ratio: auto; height: 2.5rem; flex-direction: row; gap: .4rem; }
+  .verse-sheet { padding-top: .5rem; padding-bottom: calc(env(safe-area-inset-bottom) + .5rem); }
+}

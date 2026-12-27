@@ -689,6 +689,36 @@ window.addEventListener('beforeinstallprompt', e => {
 });
 
 // A new screen starts at the top (rerender() keeps the position for in-place updates).
+/* Keep the reader's place when the phone is rotated: the text re-wraps, so remember
+   which verse is at the top (and how far into it) and return to it afterwards. */
+let readingPlace = null;
+let lastWidth = window.innerWidth;
+function readerTop() {
+  const bar = document.querySelector('.reader-bar');
+  return bar ? bar.offsetHeight : 0;
+}
+function notePlace() {
+  readingPlace = null;
+  if (window.innerWidth !== lastWidth || window.scrollY < 1) return;
+  const top = readerTop();
+  for (const el of document.querySelectorAll('.scripture p.v')) {
+    const r = el.getBoundingClientRect();
+    if (r.bottom > top) {
+      readingPlace = { el, part: Math.max(0, (top - r.top) / r.height), gap: Math.max(0, r.top - top) };
+      return;
+    }
+  }
+}
+window.addEventListener('scroll', notePlace, { passive: true });
+window.addEventListener('resize', () => {
+  if (window.innerWidth === lastWidth) return;
+  lastWidth = window.innerWidth;
+  const p = readingPlace;
+  if (!p || !p.el.isConnected) return;
+  const r = p.el.getBoundingClientRect();
+  window.scrollBy(0, r.top + p.part * r.height - readerTop() - p.gap);
+});
+
 let navCount = 0;
 window.addEventListener('hashchange', () => { navCount++; route(); if (!document.body.classList.contains('in-reader')) window.scrollTo(0, 0); });
 
